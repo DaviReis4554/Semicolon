@@ -51,6 +51,9 @@ Após instalar o Python, abra o **CMD**, PowerShell ou outro terminal e execute:
 
 ```pip install PySide6```
 
+Após instalar o Python e o PySide6, baixe e rode o arquivo
+```Semicolon.py```
+
 ## 🎥 Vídeo do projeto
 
 <h1>🚀 CRIEI MEU PRÓPRIO NAVEGADOR COM CHATGPT</h1>
